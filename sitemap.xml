@@ -1,12 +1,183 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.oreviatrade.com/</loc><lastmod>2026-10-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.oreviatrade.com/phosphate.html</loc><lastmod>2026-09-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.oreviatrade.com/oil.html</loc><lastmod>2026-09-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.oreviatrade.com/power.html</loc><lastmod>2026-09-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.oreviatrade.com/estate.html</loc><lastmod>2026-09-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.oreviatrade.com/logistics.html</loc><lastmod>2026-09-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.oreviatrade.com/privacy.html</loc><lastmod>2026-10-14</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.oreviatrade.com/terms.html</loc><lastmod>2026-10-14</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.oreviatrade.com/disclaimer.html</loc><lastmod>2026-10-14</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://www.oreviatrade.com</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com" />
+<lastmod>2026-12-28T12:25:09.161Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com" />
+<lastmod>2026-12-28T12:25:09.162Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/phosphate.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/phosphate.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/phosphate.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/phosphate.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/phosphate.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/phosphate.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/phosphate.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/phosphate.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/oil.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/oil.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/oil.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/oil.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/oil.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/oil.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/oil.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/oil.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/power.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/power.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/power.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/power.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/power.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/power.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/power.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/power.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/estate.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/estate.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/estate.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/estate.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/estate.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/estate.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/estate.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/estate.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/logistics.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/logistics.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/logistics.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/logistics.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/logistics.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/logistics.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/logistics.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/logistics.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/commodities.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/commodities.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/commodities.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/commodities.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/commodities.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/commodities.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/commodities.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/commodities.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/privacy.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/privacy.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/privacy.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/privacy.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/privacy.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/privacy.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/privacy.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/privacy.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/terms.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/terms.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/terms.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/terms.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/terms.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/terms.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/terms.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/terms.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/disclaimer.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/disclaimer.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/disclaimer.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/disclaimer.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://www.oreviatrade.com/ar/disclaimer.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.oreviatrade.com/disclaimer.html" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.oreviatrade.com/ar/disclaimer.html" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.oreviatrade.com/disclaimer.html" />
+<lastmod>2026-12-28T12:25:09.163Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.3</priority>
+</url>
 </urlset>
